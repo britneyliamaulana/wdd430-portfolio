@@ -1,4 +1,3 @@
-
 import { sql } from '@/app/lib/db';
 import ProjectList from '@/components/ProjectList';
 
@@ -13,9 +12,9 @@ interface Project {
 
 export default async function ProjectsContent() {
   const projects = await sql`
-  SELECT id, title, description, technologies, link, year_completed
-  FROM projects
-  ORDER BY id DESC
+    SELECT id, title, description, technologies, link, year_completed
+    FROM projects
+    ORDER BY id DESC
   ` as Project[];
 
   return (

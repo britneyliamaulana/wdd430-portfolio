@@ -1,8 +1,13 @@
 import { Suspense } from 'react';
 import ProjectsContent from './ProjectsContent';
+import { SignOutButton } from '@/components/sign-out-button';
+
+
 
 export default function ProjectsPage() {
   return (
+
+
     <main className="mx-auto max-w-6xl px-6 py-20">
       <div className="mb-10">
         <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-emerald-400">
@@ -18,6 +23,8 @@ export default function ProjectsPage() {
         </p>
       </div>
 
+     <SignOutButton />
+
       <Suspense
         fallback={
           <p className="text-slate-400">Loading projects...</p>
@@ -26,5 +33,8 @@ export default function ProjectsPage() {
         <ProjectsContent />
       </Suspense>
     </main>
+
+
+
   );
 }
