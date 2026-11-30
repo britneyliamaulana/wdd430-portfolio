@@ -1,12 +1,17 @@
 
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "My Portfolio",
-  description: "My WDD430 developer portfolio",
+  title: {
+    default: "Project Portfolio",
+    template: "%s | Project Portfolio",
+  },
+  description:
+    "A web development portfolio showcasing projects and applications.",
+  metadataBase: new URL(
+    "https://wdd430-portfolio-wdd8.vercel.app"
+  ),
 };
 
 export default function RootLayout({
@@ -16,11 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen flex flex-col">
-        <Header />
-        {children}
-        <Footer />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

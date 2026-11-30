@@ -2,7 +2,12 @@ import { Suspense } from 'react';
 import ProjectsContent from './ProjectsContent';
 import { SignOutButton } from '@/components/sign-out-button';
 
+import type { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Projects",
+  description: "Explore my web development projects and applications.",
+};
 
 export default function ProjectsPage() {
   return (

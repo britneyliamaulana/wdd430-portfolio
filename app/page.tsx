@@ -2,6 +2,14 @@
 import { Suspense } from 'react';
 import HomeContent from './HomeContent';
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Home",
+  description:
+    "Welcome to my web development portfolio, featuring projects and skills.",
+};
+
 export default function Home() {
   return (
     <main>
